@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://market-propiedades.netlify.app/sitemap.xml
+Sitemap: https://market-propiedades-frontend.onrender.com/sitemap.xml
